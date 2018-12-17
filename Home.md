@@ -2,6 +2,7 @@
 
 TrafficGame is een rondom educatie ontworpen spel. Het is bedoeld om groep 7 en 8 leerlingen wat meer verkeerskennis op te doen.
 
+[[UML Diagram|https://drive.google.com/file/d/1PhM1u4g7RENOnp5_dULnmpociDsx6GQn/view?usp=sharing]]
 
 ### Sprints
 1. [[Sprint 1|https://github.com/TomRoskam/TrafficGame/wiki/Sprint-1]]  
