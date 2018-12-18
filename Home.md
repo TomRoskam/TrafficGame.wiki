@@ -1,9 +1,12 @@
 # Wat is TrafficGame?
+Educatie maakt tegenwoordig nog maar in kleine mate gebruik van ICT-applicaties om basisschool studenten te helpen bij het leren. Over het algemeen is wel bekend dat leren meestal beter gaat als je betrokken bent en wat is een betere manier om dat te doen dan een spel.  
+TrafficGame is daarom ook, zoals de naam al suggereert, een verkeersspel. Een verkeersspel met als hoofdoel basisscholieren iets bij te brengen in trant van verkeerssituaties.
 
-TrafficGame is een rondom educatie ontworpen spel. Het is bedoeld om groep 7 en 8 leerlingen wat meer verkeerskennis op te doen.
+
+# Het Process
+We werken met een agile ontwikkelmethode (Scrum), om de tevredenheid van de opdrachtgever zo hoog mogelijk te houden, door regelmatig met hen om de tafel te zitten en om feedback te vragen.
 
 [[UML Diagram|https://drive.google.com/file/d/1PhM1u4g7RENOnp5_dULnmpociDsx6GQn/view?usp=sharing]]
-
 ### Sprints
 1. [[Sprint 0|https://github.com/TomRoskam/TrafficGame/wiki/Sprint-0]]  
  De brainstorm en keuze van het onderwerp voor dit project.
