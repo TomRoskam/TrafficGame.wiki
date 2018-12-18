@@ -2,7 +2,7 @@
 ### Educatie!
 Educatie maakt tegenwoordig nog maar in kleine mate gebruik van ICT-applicaties om basisschool studenten te helpen bij het leren. Over het algemeen is wel bekend dat leren meestal beter gaat als je betrokken bent en wat is een betere manier om dat te doen dan een spel.  
 
-## Spel!
+### Spel!
 TrafficGame is daarom ook, zoals de naam al suggereert, een verkeersspel. Een verkeersspel met als hoofdoel basisscholieren iets bij te brengen in trant van verkeerssituaties.
 
 
