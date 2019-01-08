@@ -13,4 +13,4 @@ Unity. Unity. Unity. Unity...
 1. Meerdere scenes overlap
 
 ## Het UML diagram
-![UML Diagram](https://drive.google.com/file/d/14_TCPqTXrQ6q4Lat0vgvMFYibusbTKtD/preview)
+![UML Diagram](https://lh3.googleusercontent.com/xxuDKOhEuPQkfvED-O6CgszgfQ3kVEt_Eeb0lC8Y7iz-Xi42DfqCAfJ0gilxNTV8R6qx_z6_5mW6NwqMrLMt4w=w1920-h893)
