@@ -21,4 +21,4 @@ We werken met een agile ontwikkelmethode (Scrum), om de tevredenheid van de opdr
  De eerste demo en de chaos van opnieuw beginnen, wegens ontevredenheid. Focus rondom set-up van werkomgeving inclusief GitHub werkend krijgen.
 
 1. [[Sprint 3|https://github.com/TomRoskam/TrafficGame/wiki/Sprint-3]]   
- Beginnen met het maken van het spel EN gehaast gereed krijgen voor de eindoplevering. (OOF)
+ Beginnen met het maken van het spel EN gehaast gereed maken voor de eindoplevering. (OOF)
