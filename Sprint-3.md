@@ -11,3 +11,6 @@ Unity. Unity. Unity. Unity...
 
 ## Problemen / Conflicten
 1. Meerdere scenes overlap
+
+## Het UML diagram
+![UML Diagram](https://drive.google.com/file/d/14_TCPqTXrQ6q4Lat0vgvMFYibusbTKtD/preview)
