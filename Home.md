@@ -9,7 +9,7 @@ TrafficGame is daarom ook, zoals de naam al suggereert, een verkeersspel. Een ve
 # Het Process
 We werken met een agile ontwikkelmethode (Scrum), om de tevredenheid van de opdrachtgever zo hoog mogelijk te houden, door regelmatig met hen om de tafel te zitten en om feedback te vragen.
 
-![UML Diagram](https://drive.google.com/file/d/1PhM1u4g7RENOnp5_dULnmpociDsx6GQn/preview)
+
 ### Sprints
 1. [[Sprint 0|https://github.com/TomRoskam/TrafficGame/wiki/Sprint-0]]  
  De brainstorm en keuze van het onderwerp voor dit project.
