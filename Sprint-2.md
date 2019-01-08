@@ -10,3 +10,6 @@ De kennismaken met het concept van "opnieuw beginnen".
 1. Product sloot niet aan bij eisen van de "klant".
 1. Niet iedereen was bekend met Unity.
 
+## Het UML Diagram van de laatste Phaser-CE versie
+![UML Diagram](https://lh5.googleusercontent.com/cl3UpXyTPv14ku7YWeFOeS7FeVfXJx2NEMroZoO-n615b2GL9xY9ncV7Ub-dKjTxKN-lEI89eH7gVVa4VT4OKw=w1920-h893)
+
