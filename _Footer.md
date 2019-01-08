@@ -1,0 +1,1 @@
+Het spel is te spelen op https://tomokp.itch.io/tg
