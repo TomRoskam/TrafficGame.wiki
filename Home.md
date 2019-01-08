@@ -17,9 +17,8 @@ We werken met een agile ontwikkelmethode (Scrum), om de tevredenheid van de opdr
 1. [[Sprint 1|https://github.com/TomRoskam/TrafficGame/wiki/Sprint-1]]  
  De eerste sprint. Focus rondom de basis werkomgeving werkende te krijgen, zoals deze Github pagina, Phaser-CE en een planning.
 
+1. [[Sprint 2|https://github.com/TomRoskam/TrafficGame/wiki/Sprint-2]]  
+ De eerste demo en de chaos van opnieuw beginnen, wegens ontevredenheid. Focus rondom set-up van werkomgeving inclusief GitHub werkend krijgen.
 
-1. [[Sprint 2|https://github.com/TomRoskam/TrafficGame/wiki/Sprint-1]]  
-
-
-
-
+1. [[Sprint 3|https://github.com/TomRoskam/TrafficGame/wiki/Sprint-3]]   
+ Het spel beginnen EN gereed krijgen voor de eindoplevering. (OOF)
