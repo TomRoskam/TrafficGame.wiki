@@ -12,5 +12,5 @@ De kennismaken met het concept van "opnieuw beginnen".
 1. Niet iedereen was bekend met Unity & C-Sharp.
 
 ## Het UML Diagram van de laatste Phaser-CE versie
-![UML Diagram](https://lh5.googleusercontent.com/cl3UpXyTPv14ku7YWeFOeS7FeVfXJx2NEMroZoO-n615b2GL9xY9ncV7Ub-dKjTxKN-lEI89eH7gVVa4VT4OKw=w1920-h893)
+![UML Diagram](https://i.imgur.com/CXgiMbz.png)
 
