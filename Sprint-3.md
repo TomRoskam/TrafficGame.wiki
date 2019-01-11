@@ -12,4 +12,4 @@ In deze sprint was het voornamelijk ons klaarmaken voor de presentatie van ons s
 
 
 ## Het UML diagram
-![UML Diagram](https://lh6.googleusercontent.com/RnEVQn92xuxhWDllhGNf2IWPhKTYqeDdbNHfF6GYURIEAEhK3awNSJLxe7GPDLFh6AetsPPgSRIxukFdSVMRsQ=w1920-h893)
+![UML Diagram](https://i.imgur.com/NyrF233.png)
