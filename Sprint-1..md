@@ -1,4 +1,4 @@
-# Sprint 0
+# Sprint 1
 De allereerste sprint. Hier ging het vooral om brainstormen en elkaar boos aankijken over ideeën.
 
 
